@@ -339,7 +339,7 @@
         function loadSelections() {
             try {
                 const saved = localStorage.getItem(STORAGE_KEY);
-                if (saved) selections = { ...selections, ...JSON.parse(saved) };
+                if (saved) selections = { ...selections, ...JSON.parse(saved) }; Object.keys(selections).forEach(function(k){ if (k.charAt(0) === "_" || !selections[k] || !selections[k].categories) delete selections[k]; });
             } catch(e) {}
         }
         function saveSelections() {
@@ -485,7 +485,7 @@
     <script src="photos_list.js?v=2"></script>
     <script src="default_selections.js?v=1"></script>
     <script src="visitas.js?v=1"></script>
-<script src="js/selector-sb-inline.js?v=1"></script>
+<script src="js/selector-sb-inline.js?v=20261207"></script>
 <script src="js/foro7-footer.js?v=1"></script>
 </body>
 </html>
